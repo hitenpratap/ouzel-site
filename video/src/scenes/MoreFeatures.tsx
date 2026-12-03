@@ -40,7 +40,7 @@ export const MoreFeatures: React.FC = () => {
 	const translated = frame >= 235;
 	const mem = useEnter(190, 50);
 	return (
-		<Scene chapter={['10', 'And more']} glowAt="50% 70%">
+		<Scene chapter={['17', 'And more']} glowAt="50% 70%">
 			<AbsoluteFill style={{paddingLeft: 96, paddingTop: 100}}>
 				<Rise delay={6}>
 					<Kicker>And more</Kicker>

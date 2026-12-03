@@ -48,7 +48,7 @@ const Reason: React.FC<{readonly n: number; readonly title: string; readonly not
 export const Shield: React.FC = () => {
 	const icon = (name: IconName, color: string) => <Icon name={name} size={28} color={color} />;
 	return (
-		<Scene chapter={['08', 'Shield']} glow="rgba(240,98,98,.25)" glowAt="60% 60%">
+		<Scene chapter={['15', 'Shield']} glow="rgba(240,98,98,.25)" glowAt="60% 60%">
 			<AbsoluteFill style={{paddingLeft: 96, paddingTop: 100}}>
 				<Rise delay={6}>
 					<Kicker color={C.redSoft}>Shield</Kicker>
@@ -71,25 +71,25 @@ export const Shield: React.FC = () => {
 					zoomFrom={1}
 					zoomTo={1.1}
 					focusX={50}
-					focusY={45}
+					focusY={60}
 				>
 					<Spot a={56} b={122}>
-						<Focus x={18.1} y={23.2} w={80.2} h={5.9} delay={56} color={C.redSoft} />
+						<Focus x={21.4} y={27.4} w={76.8} h={7.6} delay={56} color={C.redSoft} />
 					</Spot>
 					<Spot a={118} b={206}>
-						<Focus x={19.5} y={44.2} w={77.4} h={25.6} delay={118} color={C.redSoft} />
+						<Focus x={22.6} y={52.6} w={74.4} h={46.4} delay={118} color={C.redSoft} />
 					</Spot>
 					<Spot a={196} b={300}>
-						<Focus x={19.5} y={36.4} w={21.2} h={6.4} delay={196} color={C.greenSoft} dim={0.5} />
+						<Focus x={22.8} y={43.6} w={26.8} h={7.6} delay={196} color={C.greenSoft} dim={0.5} />
 					</Spot>
 				</AppShot>
 			</div>
 
 			<div style={{position: 'absolute', left: 96, top: 330, width: 560, display: 'flex', flexDirection: 'column', gap: 16}}>
-				<Reason n={1} title="Lookalike sender" note="Not the real brightbank" delay={110} />
-				<Reason n={2} title="Link text vs real destination" note="Shows one site, opens another" delay={128} />
-				<Reason n={3} title="Failed SPF / DKIM" note="The sender could not be verified" delay={146} />
-				<Reason n={4} title="Pressure tactics, no history" note="Urgent wording, no past mail" delay={164} />
+				<Reason n={1} title="The link lies" note="Shows the bank, opens a raw IP address" delay={110} />
+				<Reason n={2} title="Pressure tactics" note="Urgent wording to make you act fast" delay={128} />
+				<Reason n={3} title="Replies go somewhere else" note="Not back to the address it came from" delay={146} />
+				<Reason n={4} title="No history with this sender" note="You have never had mail from them" delay={164} />
 			</div>
 
 			<div

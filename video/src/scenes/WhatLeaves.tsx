@@ -292,7 +292,7 @@ export const WhatLeaves: React.FC = () => {
 	const headOut = interpolate(frame, [440, 458], [1, 0], clamp);
 	const capIn = useEnter(462, 26);
 	return (
-		<Scene chapter={['11', 'What leaves your computer']} glow="rgba(91,61,245,.3)" glowAt="70% 50%">
+		<Scene chapter={['18', 'What leaves your computer']} glow="rgba(91,61,245,.3)" glowAt="70% 50%">
 			<AbsoluteFill>
 				<div style={{position: 'absolute', left: 96, top: 100, width: 600, opacity: headOut}}>
 					<Rise delay={8}>

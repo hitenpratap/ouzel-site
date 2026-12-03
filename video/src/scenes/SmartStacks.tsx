@@ -146,7 +146,7 @@ export const SmartStacks: React.FC = () => {
 	const out = interpolate(frame, [212, 236], [1, 0], clamp);
 	const fadeStage: React.CSSProperties = {opacity: out, filter: `blur(${(1 - out) * 10}px)`};
 	return (
-		<Scene chapter={['04', 'Smart Stacks']} glowAt="50% 55%">
+		<Scene chapter={['05', 'Smart Stacks']} glowAt="50% 55%">
 			<AbsoluteFill style={{padding: '100px 96px 0'}}>
 				<Rise delay={8}>
 					<Kicker>Smart Stacks</Kicker>

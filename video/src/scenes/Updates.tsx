@@ -195,7 +195,7 @@ const Log: React.FC = () => (
 );
 
 export const Updates: React.FC = () => (
-	<Scene chapter={['12', 'Updates']} glow="rgba(91,61,245,.34)" glowAt="50% 55%">
+	<Scene chapter={['19', 'Updates']} glow="rgba(91,61,245,.34)" glowAt="50% 55%">
 		<Phase from={0} to={122}>
 			<Title kicker="Updates" delay={6}>Updates arrive over the air.</Title>
 			<UpdateCard />

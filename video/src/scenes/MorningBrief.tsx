@@ -5,8 +5,8 @@ import {C, mono} from '../theme';
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
 // Percent boxes on today.jpg
-const SUMMARY = {x: 20.3, y: 30.8, w: 51.8, h: 28.4};
-const SORTED = {x: 73.4, y: 30.8, w: 22.4, h: 28.4};
+const SUMMARY = {x: 24.6, y: 37, w: 70.6, h: 30.4};
+const SORTED = {x: 24.6, y: 70, w: 70.6, h: 28.4};
 
 // Spotlight that glides from the summary card to the sorted card.
 const MovingFocus: React.FC = () => {
@@ -43,7 +43,7 @@ const Item: React.FC<{readonly t: string; readonly delay: number}> = ({t, delay}
 );
 
 export const MorningBrief: React.FC = () => (
-	<Scene chapter={['03', 'Morning brief']} glowAt="70% 60%">
+	<Scene chapter={['04', 'Morning brief']} glowAt="70% 60%">
 		<AbsoluteFill style={{padding: '100px 96px 0'}}>
 			<Rise delay={8}>
 				<Kicker>Morning brief</Kicker>
@@ -58,7 +58,7 @@ export const MorningBrief: React.FC = () => (
 				<div style={{...glass(), padding: '24px 32px'}}>
 					<div style={{fontFamily: mono, fontSize: 22, color: C.violetSoft, letterSpacing: '0.1em'}}>OVERNIGHT</div>
 					<div style={{fontSize: 40, fontWeight: 700, color: C.white, marginTop: 8, lineHeight: 1.15}}>
-						<Count to={21} delay={40} /> emails. Only <span style={{color: C.violetSoft}}>6</span> need you.
+						<Count to={17} delay={40} /> emails, <span style={{color: C.violetSoft}}>already sorted.</span>
 					</div>
 				</div>
 			</Rise>
@@ -95,7 +95,7 @@ export const MorningBrief: React.FC = () => (
 				zoomFrom={1}
 				zoomTo={1.1}
 				focusX={50}
-				focusY={30}
+				focusY={60}
 			>
 				<MovingFocus />
 			</AppShot>

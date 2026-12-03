@@ -72,7 +72,7 @@ export const AiRouting: React.FC = () => {
 	const inn = useEnter(238, 26);
 	const lbl = useEnter(300, 22);
 	return (
-		<Scene chapter={['02', 'Bring your own AI']} glow="rgba(91,61,245,.3)" glowAt="50% 70%">
+		<Scene chapter={['03', 'AI for each job']} glow="rgba(91,61,245,.3)" glowAt="50% 70%">
 			<AbsoluteFill style={{alignItems: 'center', paddingTop: 100, gap: 22, textAlign: 'center'}}>
 				<Rise delay={6}>
 					<Kicker style={{opacity: 1 - out}}>Which AI does what</Kicker>

@@ -49,7 +49,7 @@ export const Composer: React.FC = () => {
 	const tone = interpolate(frame, [SWITCH, SWITCH + 14], [0, 1], {...clamp, easing: ease});
 	const att = useEnter(250, 26);
 	return (
-		<Scene chapter={['06', 'AI composer']} glowAt="40% 60%">
+		<Scene chapter={['08', 'AI composer']} glowAt="40% 60%">
 			<AbsoluteFill style={{padding: '100px 96px 0'}}>
 				<Rise delay={8}>
 					<Kicker>AI composer</Kicker>

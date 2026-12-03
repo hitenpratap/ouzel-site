@@ -434,6 +434,14 @@ export const Focus: React.FC<{
 	);
 };
 
+/** Shows its children from frame `a` to `b`, fading in and out, so one half of a scene hands off to the next. */
+export const Part: React.FC<{readonly a: number; readonly b: number; readonly children: ReactNode}> = ({a, b, children}) => {
+	const frame = useCurrentFrame();
+	const o = interpolate(frame, [a - 14, a, b - 16, b], [0, 1, 1, 0], clamp);
+	if (o <= 0) return null;
+	return <AbsoluteFill style={{opacity: o}}>{children}</AbsoluteFill>;
+};
+
 /** Thin black bars top and bottom that slide in/out (open = 0..1). */
 export const Letterbox: React.FC<{readonly open: number; readonly h?: number}> = ({open, h = 120}) => (
 	<>

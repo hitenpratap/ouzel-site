@@ -1,16 +1,9 @@
 import type {ReactNode} from 'react';
 import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
-import {AppShot, Focus, glass, Headline, Icon, Kicker, Pill, Rise, Scene, Sub, useEnter} from '../kit';
+import {AppShot, Focus, glass, Headline, Icon, Kicker, Part, Pill, Rise, Scene, Sub, useEnter} from '../kit';
 import {C, mono, ui} from '../theme';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-
-const Part: React.FC<{readonly a: number; readonly b: number; readonly children: ReactNode}> = ({a, b, children}) => {
-	const frame = useCurrentFrame();
-	const o = interpolate(frame, [a - 14, a, b - 16, b], [0, 1, 1, 0], clamp);
-	if (o <= 0) return null;
-	return <AbsoluteFill style={{opacity: o}}>{children}</AbsoluteFill>;
-};
 
 const Ring: React.FC<{readonly p: number}> = ({p}) => {
 	const r = 62;
@@ -90,7 +83,7 @@ const PartA: React.FC = () => {
 							</div>
 						</div>
 						<div>
-							<div style={{fontSize: 32, fontWeight: 700, color: C.white}}>Brightbank</div>
+							<div style={{fontSize: 32, fontWeight: 700, color: C.white}}>Pagewise</div>
 							<div style={{fontFamily: mono, fontSize: 40, letterSpacing: '0.2em', color: hidden ? C.faint : C.body, marginTop: 8}}>
 								{hidden ? '--- ---' : '●●● ●●●'}
 							</div>
@@ -124,8 +117,8 @@ const PartA: React.FC = () => {
 			</div>
 
 			<div style={{position: 'absolute', left: 980, top: 460}}>
-				<AppShot src="shots/codes.jpg" width={860} delay={20} move={200} tiltFrom={18} tiltTo={3} zoomFrom={1} zoomTo={1.25} focusX={45} focusY={62}>
-					<Focus x={18.1} y={47.9} w={26.8} h={29} delay={60} dim={0.45} />
+				<AppShot src="shots/codes.jpg" width={860} delay={20} move={200} tiltFrom={18} tiltTo={3} zoomFrom={1} zoomTo={1.25} focusX={34} focusY={88}>
+					<Focus x={21.4} y={79.2} w={25} h={20.6} delay={60} dim={0.45} />
 				</AppShot>
 			</div>
 		</>
@@ -211,7 +204,7 @@ const PartB: React.FC = () => {
 };
 
 export const Codes: React.FC = () => (
-	<Scene chapter={['09', 'Codes and locks']} glowAt="55% 60%">
+	<Scene chapter={['16', 'Codes and locks']} glowAt="55% 60%">
 		<Part a={0} b={162}>
 			<PartA />
 		</Part>

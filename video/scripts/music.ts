@@ -25,7 +25,7 @@ for (const s of scenes) {
 	frame += s.duration;
 }
 const END = frame / FPS;
-if (scenes.length !== 16) throw new Error(`expected 16 scenes in timeline.ts, found ${scenes.length}`);
+if (scenes.length !== 22) throw new Error(`expected 22 scenes in timeline.ts, found ${scenes.length}`);
 
 // ---- buffers ----------------------------------------------------------------------------------
 const N = Math.ceil((END + 0.5) * SR);

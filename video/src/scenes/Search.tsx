@@ -86,7 +86,7 @@ export const Search: React.FC = () => {
 	const bar = useEnter(12, 24);
 	const glowPulse = interpolate(frame, [24, 70], [0.2, 0.7], clamp);
 	return (
-		<Scene chapter={['07', 'Search']} glowAt="40% 55%">
+		<Scene chapter={['09', 'Search']} glowAt="40% 55%">
 			<AbsoluteFill style={{paddingLeft: 96, paddingTop: 100}}>
 				<Rise delay={6}>
 					<Kicker>Search</Kicker>
