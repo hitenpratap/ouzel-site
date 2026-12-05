@@ -166,7 +166,7 @@ const ROWS: {t: string; dest: string; what: string; owner: string; tone: 'grey' 
 	{t: '09:41:12', dest: 'localhost:11434', what: 'summary request', owner: 'Local model', tone: 'green'},
 	{t: '09:41:30', dest: 'Roost server', what: 'update check (app version, OS)', owner: 'Roost', tone: 'violet'},
 	{t: '09:41:31', dest: 'github.com', what: 'Roost 1.1 download', owner: 'Roost', tone: 'violet'},
-	{t: '09:41:44', dest: 'google-analytics.com', what: '3 anonymous events', owner: 'Google', tone: 'amber'},
+	{t: '09:41:44', dest: 'api-eu.mixpanel.com', what: '3 anonymous events', owner: 'Mixpanel', tone: 'amber'},
 ];
 
 // Beat 3: the network activity log.

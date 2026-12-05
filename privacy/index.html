@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Roost</title>
+<meta name="description" content="How Roost handles your data: your email stays on your computer, Roost's server holds a small profile, and usage stats are anonymous and optional.">
+<link rel="icon" type="image/png" href="../icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0B10;color:#E7E8EE;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:#A996FF}a:hover{color:#C7BBFF}
+a:focus-visible{outline:2px solid #A996FF;outline-offset:3px}
+h1,h2,h3{font-family:'Bricolage Grotesque',Inter,sans-serif;color:#FFFFFF;text-wrap:balance}
+h1{margin:0 0 8px;font-weight:800;font-size:clamp(36px,6vw,56px);line-height:1.02;letter-spacing:-0.03em}
+h2{margin:48px 0 12px;font-size:26px;line-height:1.2;letter-spacing:-0.02em}
+h3{margin:28px 0 8px;font-size:20px}
+p{margin:0 0 14px;text-wrap:pretty}
+ul{margin:0 0 14px;padding-left:22px}li{margin:6px 0}
+strong{color:#FFFFFF}
+code{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.88em;background:#181B25;border:1px solid #2E3342;border-radius:6px;padding:1px 6px;overflow-wrap:anywhere}
+hr{border:0;border-top:1px solid #1C1F2A;margin:40px 0}
+.tw{overflow-x:auto;margin:0 0 16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border:1px solid #23273A;overflow-wrap:break-word}
+th{background:#12141C;color:#FFFFFF}
+.muted{color:#9AA0B4;margin:0 0 32px}
+header,main,.fin{max-width:760px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+header{padding-top:22px;padding-bottom:22px}
+.brand{display:inline-flex;align-items:center;gap:10px;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:19px;letter-spacing:-0.01em}
+.brand img{width:32px;height:32px;border-radius:9px}
+main{padding-top:24px;padding-bottom:64px;overflow-wrap:anywhere}
+footer{border-top:1px solid #1C1F2A;padding:28px 0}
+.fin{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;color:#8A90A4}
+.fin a{color:#8A90A4;text-decoration:none}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="/"><img src="../icon.png" alt=""><span>Roost</span></a>
+</header>
+<main>
+<h1>Roost Privacy Policy</h1>
+<p class="muted">Last updated: 5 December 2026. Operator: Manthan. Contact: <a href="mailto:privacy@manthan-ai.xyz">privacy@manthan-ai.xyz</a>.</p>
+<h2>1. Summary</h2>
+<ul><li><strong>Your email stays on your computer.</strong> Roost reads your mail straight from your email provider and stores it only on your device. We never receive your emails, attachments, contacts or search index.</li><li><strong>Roost's server holds a small profile:</strong> your name, email address, country, operating system, app version, notification choices and a device ID. Nothing else.</li><li><strong>No passwords go to us.</strong> The Roost profile has no password. Your mail passwords and AI keys stay in your computer's keychain.</li><li><strong>Analytics are anonymous and optional.</strong> Usage counts go to Mixpanel (stored in the EU) without any content. They are off by default in the EU/EEA, UK and Switzerland, and you can turn them off anywhere.</li><li><strong>AI runs where you choose.</strong> Use a local model and nothing leaves your computer. Use your own cloud key and only the text a feature needs is sent, straight from your computer to your provider.</li><li><strong>You can delete everything.</strong> "Delete my profile" removes your data from our server. "Delete all local data" wipes the app's data on your computer.</li></ul>
+<h2>2. What stays on your computer</h2>
+<ul><li>Your emails and attachments.</li><li>The search index.</li><li>AI summaries, drafts and your writing-style profile.</li><li>Rules, labels and settings.</li><li>Credentials: mail app passwords, Microsoft sign-in tokens and AI keys. These live in your operating system's keychain (macOS Keychain, Windows Credential Manager, Linux Secret Service). They are never in the app's database, config files or logs.</li></ul>
+<p>Roost does not add its own encryption on top of your files. It relies on your operating system's disk encryption (FileVault, BitLocker or LUKS). The "What lives where" screen shows whether disk encryption is on and how to turn it on if it is off.</p>
+<p>Roost does not write email content or full AI prompts and responses to its logs.</p>
+<h2>3. What Roost's servers hold</h2>
+<p>When you set up Roost, it creates a profile on our server. The profile contains exactly these fields:</p>
+<div class="tw"><table><thead><tr><th>Field</th><th>Why we hold it</th></tr></thead><tbody><tr><td>Name</td><td>To address you in messages and in your profile.</td></tr><tr><td>Email address</td><td>To restore your choices if you reinstall, and to send one-time codes and (if you opt in) product news.</td></tr><tr><td>Country</td><td>To target notices and to set the analytics default (off in the EU/EEA, UK and Switzerland).</td></tr><tr><td>Operating system</td><td>To send the right update and notices.</td></tr><tr><td>App version</td><td>To send the right update and notices.</td></tr><tr><td>Notification choices</td><td>To respect what you opted into.</td></tr><tr><td>Device ID</td><td>To deliver notifications to your installation.</td></tr></tbody></table></div>
+<p><strong>We do not hold:</strong> passwords, email content, attachments, contacts, search terms, or AI prompts and answers.</p>
+<p><strong>Where:</strong> the profile is stored with Cloudflare (Workers and D1 database) in Cloudflare's Eastern Europe region (EEUR), with read replication off. The database is not pinned to an EU jurisdiction, and Cloudflare may process requests at its nearest edge location. Cloudflare acts as our hosting processor. Cloudflare's request logging (Workers observability) is turned off for Roost's server.</p>
+<p><strong>How long:</strong></p>
+<ul><li>Profile: until you delete it with "Delete my profile".</li><li>One-time codes: 6 digits, expire after 10 minutes, work once and allow at most 5 attempts. They are stored only as a hash.</li><li>Rate-limit records (used to stop abuse): only a salted hash of an email address or IP address, with a counter. They are deleted after 24 hours.</li><li>IP addresses: Roost's server does not store raw IP addresses. Cloudflare, as the network provider, may process them to deliver and protect the service under its own terms.</li></ul>
+<h2>4. One-time codes</h2>
+<p>Roost has no password. When you restore a profile on a new install, download your data or delete your profile, we email you a one-time code to confirm it is you.</p>
+<p>We use <strong>Mailjet</strong> to send these emails. Mailjet receives your email address and the code (and the email text around it). Mailjet (Sinch) acts as our processor under its data processing terms. Mailjet stores message data in the EU.</p>
+<h2>5. Updates and notifications</h2>
+<ul><li><strong>Updates</strong> are downloaded from GitHub Releases. Update files are signed, and Roost checks the signature before installing. You choose when to install.</li><li><strong>The notice feed</strong> is a small file Roost checks every few hours. The check sends your operating system and app version so you get the right notices. It does not send mail data.</li><li><strong>Security and update notices</strong> are always on.</li><li><strong>Product news and offers</strong> are off unless you opt in, and we send at most two a month.</li><li>GitHub receives the usual connection details (such as your IP address) when you download from it, under GitHub's own terms.</li></ul>
+<h2>6. Usage analytics</h2>
+<p>Roost can send anonymous usage statistics to <strong>Mixpanel, Inc.</strong> (Mixpanel is a recipient). The data is stored in the EU (Mixpanel EU Data Residency). The app sends it directly to Mixpanel's EU servers, in batches. It does not pass through our server.</p>
+<p><strong>What is sent:</strong> events built from fixed lists and plain counts. These are all of them:</p>
+<ul><li><code>first_run</code> (flagged <code>reinstall</code> if the app finds an earlier analytics ID) and <code>app_open</code>.</li><li><code>screen_opened</code>: which screen you open (for example inbox, search, compose, brief or settings) and, for settings, which section.</li><li><code>feature_used</code>: which feature you use (for example brief, catch me up, AI compose, ask, summaries, rules, suggest replies, translate, unsubscribe, sign-in code copied, saved search).</li><li><code>account_added</code> and <code>account_removed</code>: the provider type only (Gmail, Outlook, iCloud, Yahoo, AOL, Zoho, other IMAP).</li><li><code>ai_provider_set</code>: which AI provider preset you choose.</li><li><code>update_installed</code>.</li><li><code>daily_snapshot</code>, once a day: how many accounts you have and how many per provider type; whether AI is off, local or cloud, and which preset; on/off for automatic updates, sender logos, remote images, reply drafting and the sensitive-mail lock; and the Screener mode.</li><li>Every event carries the app version and your operating system.</li></ul>
+<p><strong>What is never sent:</strong> email content, subjects, addresses, contacts, money amounts or ranges, merchants, subscriptions, search text, AI prompts or output, passwords, or any free text. Events are built from a closed list in the app, so personal data cannot be added by accident.</p>
+<p><strong>Identifier:</strong> analytics uses a random analytics ID that is separate from your Roost device ID. The two cannot be joined. Mixpanel also keeps one anonymous profile per analytics ID, with the same values as the daily snapshot (accounts and provider types, AI mode and preset, a few app settings, app version and OS). It has no name, email address or location. The analytics ID is also kept in your system keychain, so reinstalling Roost does not count you as a new user. Delete all local data removes it.</p>
+<p><strong>Defaults and control:</strong></p>
+<ul><li>Off by default if you pick a country in the EU/EEA, UK or Switzerland, or pick none. You must turn it on yourself.</li><li>Everywhere else, the setting starts on. You can turn it off at any time.</li><li>Turn it off any time under Settings › Profile and notifications. Nothing is queued or sent after that, and anything waiting is dropped.</li><li>Roost asks Mixpanel not to use your IP address for location (<code>ip=0</code>). Mixpanel still receives the connection details any server receives, under Mixpanel's own terms.</li><li>Mixpanel keeps events and profiles for the retention period set in our Mixpanel project.</li><li>To have your analytics data deleted, email <a href="mailto:privacy@manthan-ai.xyz">privacy@manthan-ai.xyz</a>. The analytics ID is random and the app shows it nowhere today, so we delete by matching what you can tell us about your install. You can also reset it yourself: Delete all local data removes the ID from your computer, and a new install then starts with a new one.</li></ul>
+<h2>7. Your email providers</h2>
+<p>Roost connects to your email provider (Gmail, iCloud, Yahoo, Outlook or any IMAP/SMTP host) directly from your computer. We are not in the middle. Your provider's own privacy policy covers the mail it holds.</p>
+<p>For Microsoft accounts, Roost opens Microsoft's sign-in page in your browser. Roost never sees your Microsoft password. It stores the sign-in token in your keychain.</p>
+<p>For other providers you enter an app password. Roost keeps it in your keychain.</p>
+<h2>8. AI providers you choose</h2>
+<p>Roost includes no AI model and never proxies your prompts. You pick where AI runs.</p>
+<ul><li><strong>Local models</strong> (for example Ollama or LM Studio): nothing leaves your computer.</li><li><strong>Cloud AI with your own key</strong> (for example OpenAI, Anthropic, Google Gemini, OpenRouter, Groq or a custom server): Roost sends the text a feature needs, directly from your computer to that provider, under your own account.</li><li><strong>Safeguards:</strong><ul><li>Card numbers, PAN (India's tax ID), passport numbers and bank account numbers are masked before anything is sent.</li><li>You can mark an account as local only, so it never uses cloud AI.</li><li>You can block specific senders from cloud AI with a rule.</li><li>You can choose "ask me every time" to preview what will be sent.</li><li>Every cloud request is recorded in the network activity log, showing the destination and what it carried.</li></ul></li><li><strong>The provider's terms apply</strong> to what you send under your account. Check how your provider uses and keeps your data. We have no access to it.</li></ul>
+<h2>9. Remote images, unsubscribe and DKIM checks</h2>
+<p>Roost blocks remote images in emails by default. These are the only times it contacts a sender's servers or the wider internet for mail features:</p>
+<ul><li><strong>Remote images:</strong> only when you click "Show images". Your computer then fetches the images from the sender's servers, which can tell the sender that you opened the email.</li><li><strong>Unsubscribe:</strong> only when you choose to unsubscribe. Roost sends the one-click request the sender listed, or sends an email to the address it listed.</li><li><strong>DKIM checks:</strong> when your provider gives no result for a message, Roost looks up the sender's public key through DNS to check the signature. This is a lookup of the sender's domain, not your mail.</li></ul>
+<p>These connections appear in the network activity log.</p>
+<h2>10. Your rights</h2>
+<ul><li><strong>Access and export:</strong> "Download my data" gives you the data we hold about you, after a one-time code check. "Export everything" exports your local data.</li><li><strong>Deletion:</strong> "Delete my profile" removes your profile from our server. "Delete all local data" wipes the app's data from your computer.</li><li><strong>Correction:</strong> you can change your notification choices in the app. To correct your name, email address or country, email <a href="mailto:privacy@manthan-ai.xyz">privacy@manthan-ai.xyz</a>.</li><li><strong>Restore:</strong> reinstalling with the same email address brings your choices back, after a one-time code check.</li><li><strong>Other rights</strong> (restriction, objection, portability, withdrawing consent): email <a href="mailto:privacy@manthan-ai.xyz">privacy@manthan-ai.xyz</a>. You can turn off usage analytics yourself at any time under Settings › Profile and notifications.</li></ul>
+<h3>Legal bases (EU, EEA, UK and Switzerland)</h3>
+<ul><li><strong>Your profile on Roost's server:</strong> performance of the service you asked for (restoring your choices, notices and updates), and our legitimate interests in security and preventing abuse (rate limits).</li><li><strong>One-time code emails:</strong> performance of your request (restore, download or delete).</li><li><strong>Usage analytics:</strong> your consent (opt-in) in the EU/EEA, UK and Switzerland. Elsewhere, where consent is not required, our legitimate interest in knowing how the app is used. You can always turn it off.</li><li><strong>Product news:</strong> your consent. It is off until you turn it on.</li></ul>
+<p>You have the right to access, correct, delete, restrict and object to the use of your data, to data portability, and to withdraw consent at any time. Use the app (Profile and notifications: Download my data, Delete my profile) or email <a href="mailto:privacy@manthan-ai.xyz">privacy@manthan-ai.xyz</a>. You can complain to your local data protection authority.</p>
+<p><strong>International transfers.</strong> Cloudflare, Mailjet and Mixpanel may process data outside the EU. They rely on standard contractual clauses or the EU-US Data Privacy Framework, as their own terms describe.</p>
+<h3>India (Digital Personal Data Protection Act, 2023)</h3>
+<ul><li><strong>Notice:</strong> sections 3 to 6 say what we collect and why.</li><li><strong>Consent:</strong> usage analytics run only with your consent where the app asks for it, and you can withdraw it at any time in the app.</li><li><strong>Your rights:</strong> access, correction and erasure of your data, and grievance redressal. Contact Manthan at <a href="mailto:privacy@manthan-ai.xyz">privacy@manthan-ai.xyz</a>. We have not appointed a separate data protection officer.</li><li><strong>Complaint:</strong> if we do not resolve your grievance, you can complain to the Data Protection Board of India.</li></ul>
+<h3>California and other regions</h3>
+<p>We do not sell personal information. We do not share it for cross-context behavioural advertising. We do not use sensitive personal information to infer characteristics about you. Residents of California and other regions with privacy laws can use their rights by emailing <a href="mailto:privacy@manthan-ai.xyz">privacy@manthan-ai.xyz</a>.</p>
+<p>Data held only on your computer is under your control. We cannot see or delete it for you.</p>
+<h2>11. Children</h2>
+<p>Roost is not meant for children under 16. We do not knowingly create profiles for them. If you believe a child has given us data, contact <a href="mailto:privacy@manthan-ai.xyz">privacy@manthan-ai.xyz</a> and we will delete it.</p>
+<h2>12. Changes to this policy</h2>
+<p>If we change this policy, we will post the new version at <a href="https://roost.manthan-ai.xyz/privacy/">https://roost.manthan-ai.xyz/privacy/</a> and update the date at the top. We will say what changed in the release notes. For changes that matter, we will tell you in the app before they apply. We will not start sending any new kind of data from your computer without asking you first.</p>
+<h2>13. Contact</h2>
+<p>Manthan<br><a href="mailto:privacy@manthan-ai.xyz">privacy@manthan-ai.xyz</a></p>
+<p>Manthan is also the privacy and grievance contact. No separate data protection officer is appointed.</p>
+</main>
+<footer>
+  <div class="fin">
+    <span>© 2026 Manthan · Roost, local-only AI email</span>
+    <a href="/">Back to roost.manthan-ai.xyz</a>
+  </div>
+</footer>
+</body>
+</html>

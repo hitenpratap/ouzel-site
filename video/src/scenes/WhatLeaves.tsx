@@ -345,7 +345,7 @@ export const WhatLeaves: React.FC = () => {
 				<Card
 					d={DESTS[3]}
 					icon="chart"
-					title="Google Analytics"
+					title="Mixpanel"
 					tag={<Pill tone="amber" size={22}>Opt-in in EU/EEA, UK, CH</Pill>}
 				>
 					<Desc>
