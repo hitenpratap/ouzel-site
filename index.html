@@ -105,6 +105,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #A996FF;outline-offset:3p
     <a href="#features" style="color: #B4B9C9; text-decoration: none">Features</a>
     <a href="#how" style="color: #B4B9C9; text-decoration: none">How it works</a>
     <a href="#privacy" style="color: #B4B9C9; text-decoration: none">Privacy</a>
+<a href="#feedback" style="color: #B4B9C9; text-decoration: none">Feedback</a>
     <a href="#download" style="color: #B4B9C9; text-decoration: none">Download</a>
   </nav>
 </header>
@@ -834,11 +835,50 @@ button:focus-visible,a:focus-visible{outline:2px solid #A996FF;outline-offset:3p
   </div>
 </section>
 
+<!-- FEEDBACK: the buttons open the issue forms in .github/ISSUE_TEMPLATE -->
+<section id="feedback" style="padding: 120px 24px; border-top: 1px solid #1C1F2A">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+    <div class="reveal" style="max-width: 680px; display: flex; flex-direction: column; gap: 14px">
+      <span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px; letter-spacing: .1em; text-transform: uppercase; color: #A996FF">Open an issue / Suggest a feature</span>
+      <h2 style="margin: 0; font-family: 'Bricolage Grotesque', Inter, sans-serif; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; letter-spacing: -0.03em; color: #FFFFFF">Found a bug? Have an idea?</h2>
+      <p style="margin: 0; color: #9AA0B4; font-size: 17px; line-height: 1.55">Tell us what's broken or what would make Roost better. Bugs and ideas are tracked in public on GitHub, where you can also see what others have reported.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 16px">
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 18px; padding: 32px; border-radius: 20px; background: #12141C; border: 1px solid #23273A">
+        <h3 style="margin: 0; font-family: 'Bricolage Grotesque', Inter, sans-serif; font-size: 24px; color: #FFFFFF">Report a bug</h3>
+        <p style="margin: 0; color: #9AA0B4; font-size: 15px">Something in Roost doesn't work as it should. What helps:</p>
+        <ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: #D3D6E0; font-size: 15px; line-height: 1.5">
+          <li>What you did, what you expected and what happened instead</li>
+          <li>Steps to make it happen again</li>
+          <li>Your Roost version (Settings › Updates) and operating system</li>
+          <li>The mail provider, if it's about one account</li>
+        </ul>
+        <a class="dl-btn" href="https://github.com/hitenpratap/roost-site/issues/new?template=bug_report.yml" style="margin-top: auto; align-self: flex-start"><span>Report a bug</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+      </div>
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 18px; padding: 32px; border-radius: 20px; background: #12141C; border: 1px solid #23273A">
+        <h3 style="margin: 0; font-family: 'Bricolage Grotesque', Inter, sans-serif; font-size: 24px; color: #FFFFFF">Suggest a feature</h3>
+        <p style="margin: 0; color: #9AA0B4; font-size: 15px">An idea that would make Roost better. What helps:</p>
+        <ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: #D3D6E0; font-size: 15px; line-height: 1.5">
+          <li>What you'd like to do, in your own words</li>
+          <li>Why it matters to you</li>
+          <li>How you picture it working, if you have an idea</li>
+        </ul>
+        <a class="dl-btn" href="https://github.com/hitenpratap/roost-site/issues/new?template=feature_request.yml" style="margin-top: auto; align-self: flex-start; background: transparent; border: 1px solid #5B3DF5; box-shadow: none"><span>Suggest a feature</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+      </div>
+    </div>
+    <div class="reveal" style="display: flex; flex-direction: column; gap: 10px; padding: 20px 24px; border-radius: 16px; background: rgba(47,180,99,.07); border: 1px solid rgba(47,180,99,.5)">
+      <p style="margin: 0; color: #FFFFFF; font-size: 15px; font-weight: 600">Issues are public: don't include email text, email addresses, passwords or screenshots that show your mail.</p>
+      <p style="margin: 0; color: #9AA0B4; font-size: 14px">Posting needs a free GitHub account. In the app, Settings › Open an issue / Suggest a feature opens the same forms with your Roost version filled in.</p>
+    </div>
+    <a class="dl-all" href="https://github.com/hitenpratap/roost-site/issues"><span>See all reports on GitHub</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+  </div>
+</section>
+
 <footer style="position: relative; overflow: hidden; border-top: 1px solid #1C1F2A; padding: 28px 24px 0; height: clamp(200px, 26vw, 380px); box-sizing: border-box">
   <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: -0.2em; text-align: center; font-family: 'Bricolage Grotesque', Inter, sans-serif; font-weight: 800; font-size: clamp(150px, 29vw, 440px); line-height: 1; letter-spacing: -0.05em; color: #161924; white-space: nowrap; user-select: none">roost</div>
   <div style="position: relative; max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; color: #8A90A4">
     <span>© 2026 Manthan · Roost, local-only AI email</span>
-    <nav aria-label="Footer" style="display: flex; align-items: center; gap: 14px">
+    <nav aria-label="Footer" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px">
       <a href="#tour" style="color: #8A90A4; text-decoration: none">Tour</a>
       <span aria-hidden="true" style="color: #3A3F52">·</span>
       <a href="#how" style="color: #8A90A4; text-decoration: none">How it works</a>
@@ -846,6 +886,8 @@ button:focus-visible,a:focus-visible{outline:2px solid #A996FF;outline-offset:3p
       <a href="#privacy" style="color: #8A90A4; text-decoration: none">Privacy</a>
       <span aria-hidden="true" style="color: #3A3F52">·</span>
       <a href="#download" style="color: #8A90A4; text-decoration: none">Download</a>
+      <span aria-hidden="true" style="color: #3A3F52">·</span>
+      <a href="#feedback" style="color: #8A90A4; text-decoration: none">Feedback</a>
     </nav>
   </div>
 </footer>
