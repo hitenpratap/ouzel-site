@@ -1,13 +1,13 @@
 import {AbsoluteFill, Composition, Folder} from 'remotion';
 import {FilmFinish} from './kit';
-import {RoostExplainer} from './RoostExplainer';
+import {OuzelExplainer} from './OuzelExplainer';
 import {SCENES, TOTAL} from './timeline';
 
 export const RemotionRoot: React.FC = () => (
 	<>
 		<Composition
-			id="RoostExplainer"
-			component={RoostExplainer}
+			id="OuzelExplainer"
+			component={OuzelExplainer}
 			durationInFrames={TOTAL}
 			fps={30}
 			width={1920}

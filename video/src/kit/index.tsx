@@ -174,7 +174,7 @@ export const Count: React.FC<{readonly from?: number; readonly to: number; reado
 };
 
 /** The Ouzel mark: violet tile, a white bird that settles onto its perch, orange eye. */
-export const RoostMark: React.FC<{readonly size?: number; readonly delay?: number; readonly style?: CSSProperties}> = ({
+export const OuzelMark: React.FC<{readonly size?: number; readonly delay?: number; readonly style?: CSSProperties}> = ({
 	size = 160,
 	delay = 0,
 	style,
