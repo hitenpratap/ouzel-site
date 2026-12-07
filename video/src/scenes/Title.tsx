@@ -44,7 +44,7 @@ export const Title: React.FC = () => (
 			<RoostMark size={200} delay={10} />
 			<Rise delay={34} blur={24}>
 				<Headline size={176} style={{fontFamily: display, letterSpacing: '-0.05em'}}>
-					Roost
+					Ouzel
 				</Headline>
 			</Rise>
 			<Rise delay={58}>

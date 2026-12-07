@@ -24,7 +24,7 @@ export const CatchMeUp: React.FC = () => (
 			boxes={BOXES}
 			focusY={70}
 		>
-			<Call icon="sparkle" text="Roost’s read sums up the whole thread" delay={44} />
+			<Call icon="sparkle" text="Ouzel’s read sums up the whole thread" delay={44} />
 			<Call icon="calendar" text="Dates and deadlines pulled out" delay={108} />
 			<Call icon="search" text="Find related emails in one click" delay={168} />
 			<Call icon="pen" text="Shorter, warmer or more formal in one tap" delay={214} />

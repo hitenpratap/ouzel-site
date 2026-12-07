@@ -3,14 +3,14 @@ import {glass, Headline, Icon, Kicker, Part, Pill, Rise, Scene, Typewriter} from
 import {Call, ShotLayout} from '../kit/ShotLayout';
 import {C} from '../theme';
 
-// Percent boxes on jobs.jpg: the request and the filters Roost read, the counts, the senders to tick.
+// Percent boxes on jobs.jpg: the request and the filters Ouzel read, the counts, the senders to tick.
 const BOXES = [
 	{t: 40, x: 24, y: 32, w: 71, h: 15.6},
 	{t: 100, x: 24, y: 56.2, w: 71.2, h: 12},
 	{t: 150, x: 24.2, y: 70.6, w: 71, h: 29.4},
 ] as const;
 
-// Same examples as the landing page's "Hand Roost a job" section.
+// Same examples as the landing page's "Hand Ouzel a job" section.
 const EXAMPLES: ReadonlyArray<{ask: string; does: string; tags: string[]}> = [
 	{ask: 'Unsubscribe me from newsletters I never open', does: 'One click where the list allows it; the rest are left for you.', tags: ['Unsubscribe', 'Archive']},
 	{ask: 'Save every invoice from this year to a folder', does: 'Into Downloads, with a summary sheet.', tags: ['Save attachments']},
@@ -29,7 +29,7 @@ const PROMISES: ReadonlyArray<[IconName, string]> = [
 
 const Plan: React.FC = () => (
 	<ShotLayout
-		kicker="Hand Roost a job · ⌘K"
+		kicker="Hand Ouzel a job · ⌘K"
 		headline={
 			<>
 				Say what you
@@ -50,7 +50,7 @@ const Plan: React.FC = () => (
 				</div>
 			</div>
 		</Rise>
-		<Call icon="search" text="Roost reads the filters and counts the mail itself" delay={100} />
+		<Call icon="search" text="Ouzel reads the filters and counts the mail itself" delay={100} />
 		<Call icon="check" text="You tick the senders, then press Run" delay={150} />
 	</ShotLayout>
 );
@@ -59,7 +59,7 @@ const Examples: React.FC = () => (
 	<>
 		<div style={{position: 'absolute', left: 96, top: 100}}>
 			<Rise delay={206}>
-				<Kicker>Hand Roost a job</Kicker>
+				<Kicker>Hand Ouzel a job</Kicker>
 			</Rise>
 			<Rise delay={212} style={{marginTop: 14}}>
 				<Headline size={84}>Any job, in plain words.</Headline>
@@ -95,7 +95,7 @@ const Examples: React.FC = () => (
 );
 
 export const Jobs: React.FC = () => (
-	<Scene chapter={['14', 'Hand Roost a job']} glowAt="65% 55%">
+	<Scene chapter={['14', 'Hand Ouzel a job']} glowAt="65% 55%">
 		<Part a={0} b={200}>
 			<Plan />
 		</Part>

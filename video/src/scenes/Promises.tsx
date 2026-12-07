@@ -1,7 +1,7 @@
 import {Scene} from '../kit';
 import {Call, Note, ShotLayout} from '../kit/ShotLayout';
 
-// Percent boxes on promises.jpg: the overdue list, how Roost knows, the drafted update and reminders.
+// Percent boxes on promises.jpg: the overdue list, how Ouzel knows, the drafted update and reminders.
 const BOXES = [
 	{t: 44, x: 21.8, y: 43.8, w: 34, h: 32.8},
 	{t: 110, x: 59.3, y: 51.6, w: 36.5, h: 21.6},

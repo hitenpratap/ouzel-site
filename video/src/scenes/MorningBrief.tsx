@@ -58,7 +58,7 @@ export const MorningBrief: React.FC = () => (
 				<div style={{...glass(), padding: '24px 32px'}}>
 					<div style={{fontFamily: mono, fontSize: 22, color: C.violetSoft, letterSpacing: '0.1em'}}>OVERNIGHT</div>
 					<div style={{fontSize: 40, fontWeight: 700, color: C.white, marginTop: 8, lineHeight: 1.15}}>
-						<Count to={17} delay={40} /> emails, <span style={{color: C.violetSoft}}>already sorted.</span>
+						<Count to={15} delay={40} /> emails, <span style={{color: C.violetSoft}}>already sorted.</span>
 					</div>
 				</div>
 			</Rise>

@@ -1,7 +1,7 @@
 import {Scene} from '../kit';
 import {Call, ShotLayout} from '../kit/ShotLayout';
 
-// Percent boxes on screener.jpg: a waiting sender, Roost's suggestion, the choices, accept all.
+// Percent boxes on screener.jpg: a waiting sender, Ouzel's suggestion, the choices, accept all.
 const BOXES = [
 	{t: 44, x: 21.9, y: 38.8, w: 48.2, h: 44},
 	{t: 104, x: 23.6, y: 54.5, w: 45, h: 12.4},
@@ -26,7 +26,7 @@ export const Screener: React.FC = () => (
 			focusY={55}
 		>
 			<Call icon="user" text="First-time senders wait here, out of your inbox" delay={44} />
-			<Call icon="tag" text="Roost suggests where they belong, and says why" delay={104} />
+			<Call icon="tag" text="Ouzel suggests where they belong, and says why" delay={104} />
 			<Call icon="check" text="Let in, Updates, Promotions or Block, per address or domain" delay={164} />
 			<Call icon="layers" text="Accept all suggestions at once" delay={220} />
 		</ShotLayout>

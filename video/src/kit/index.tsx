@@ -173,7 +173,7 @@ export const Count: React.FC<{readonly from?: number; readonly to: number; reado
 	return <>{Math.round(interpolate(frame, [delay, delay + dur], [from, to], {...clamp, easing: easeOut}))}</>;
 };
 
-/** The Roost mark: violet tile, a white bird that settles onto its perch, orange eye. */
+/** The Ouzel mark: violet tile, a white bird that settles onto its perch, orange eye. */
 export const RoostMark: React.FC<{readonly size?: number; readonly delay?: number; readonly style?: CSSProperties}> = ({
 	size = 160,
 	delay = 0,
@@ -329,7 +329,7 @@ export const Scene: React.FC<{
 };
 
 /**
- * A real Roost screenshot (public/shots/*.jpg, 2400×1550) in a floating app window.
+ * A real Ouzel screenshot (public/shots/*.jpg, 2400×1550) in a floating app window.
  * The window tilts in with perspective, then the camera eases from `zoomFrom` to `zoomTo`
  * around (`focusX`%, `focusY`%) of the screenshot over `move` frames.
  * Children render on top of the screenshot in the same zoomed space (use % positions).

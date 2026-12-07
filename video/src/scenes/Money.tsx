@@ -1,7 +1,7 @@
 import {Scene} from '../kit';
 import {Call, Note, ShotLayout} from '../kit/ShotLayout';
 
-// Percent boxes on money.jpg: subscriptions, bills and refunds, what Roost noticed.
+// Percent boxes on money.jpg: subscriptions, bills and refunds, what Ouzel noticed.
 const BOXES = [
 	{t: 44, x: 21.9, y: 31.2, w: 24.7, h: 18.8},
 	{t: 110, x: 47.5, y: 31.2, w: 50.3, h: 18.8},

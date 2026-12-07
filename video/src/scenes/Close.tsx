@@ -76,7 +76,7 @@ export const Close: React.FC = () => {
 					<RoostMark size={200} delay={T + 2} />
 					<Rise delay={T + 20} blur={24}>
 						<Headline size={176} style={{fontFamily: display, letterSpacing: '-0.05em'}}>
-							Roost
+							Ouzel
 						</Headline>
 					</Rise>
 					<Rise delay={T + 40}>

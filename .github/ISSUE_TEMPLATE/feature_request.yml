@@ -1,5 +1,5 @@
 name: Suggest a feature
-description: An idea that would make Roost better.
+description: An idea that would make Ouzel better.
 title: "[Feature]: "
 labels: ["enhancement"]
 body:
@@ -17,12 +17,12 @@ body:
   - type: textarea
     id: idea
     attributes:
-      label: How could Roost help?
+      label: How could Ouzel help?
       description: How you picture it working. Optional.
   - type: input
     id: version
     attributes:
-      label: Roost version
+      label: Ouzel version
       description: Shown in Settings › Updates.
       placeholder: "0.1.13"
   - type: checkboxes
